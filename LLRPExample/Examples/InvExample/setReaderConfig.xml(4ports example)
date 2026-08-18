@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<SET_READER_CONFIG
+   xmlns="http://www.llrp.org/ltk/schema/core/encoding/xml/1.0"
+   xmlns:llrp="http://www.llrp.org/ltk/schema/core/encoding/xml/1.0"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.llrp.org/ltk/schema/core/encoding/xml/1.0" 
+ MessageID="0">
+    <ResetToFactoryDefault>false</ResetToFactoryDefault>
+	<AntennaProperties>
+		<AntennaID>1</AntennaID>
+		<AntennaGain>0</AntennaGain>
+		<AntennaConnected>1</AntennaConnected>
+	</AntennaProperties>
+	<AntennaProperties>
+		<AntennaID>2</AntennaID>
+		<AntennaGain>0</AntennaGain>
+		<AntennaConnected>1</AntennaConnected>
+	</AntennaProperties>
+	<AntennaProperties>
+		<AntennaID>3</AntennaID>
+		<AntennaGain>0</AntennaGain>
+		<AntennaConnected>0</AntennaConnected>
+	</AntennaProperties>
+	<AntennaProperties>
+		<AntennaID>4</AntennaID>
+		<AntennaGain>0</AntennaGain>
+		<AntennaConnected>0</AntennaConnected>
+	</AntennaProperties>
+	<AntennaConfiguration>
+		<AntennaID>0</AntennaID>
+		<RFTransmitter>
+			<!-- Hopping Frequency Table ID -->
+			<!-- 0  - Default -->
+			<!-- 1  - Hong Kong  -->
+			<!-- 2  - South Africa -->
+			<!-- 3  - Thailand -->
+			<!-- 4  - LH1 -->
+			<!-- 5  - LH2 -->
+			<!-- 6  - Venezuela -->
+			<!-- 7  - Dominican Republic -->
+			<!-- 8  - Indonesia -->
+			<!-- 9  - UH2 -->
+			<!-- 10 - Uruguay -->
+			<!-- 11 - FCC -->
+			<!-- 12 - UH1 -->
+			<!-- 13 - Argentina -->
+			<!-- 14 - Malaysia -->
+			<!-- 15 - Singapore -->
+			<!-- 16 - Australia -->
+			<!-- 17 - Brazil 902-904 -->
+			<!-- 18 - Brazil 917-924 -->
+			<!-- 19 - Brazil 915-927 -->
+			<!-- 20 - Brazil 902-906, 915-927 -->
+			<!-- 21 - Brazil 902-906 -->
+			<!-- 22 - Philippine -->
+			<!-- 23 - Costa Rica -->
+			<!-- 24 - Peru -->
+			<!-- 25 - Colombia -->
+			<!-- 26 - Israel -->
+			<!-- 27 - Panama -->
+			<!-- 28 - Chile -->
+			<!-- Fixed Frequency Table ID -->
+			<!-- 0  - Default -->
+			<!-- 1  - ETSI  -->
+			<!-- 2  - India  -->
+			<HopTableID>0</HopTableID> <!-- Only valid for AntennaID = 0  -->
+			<!-- Fixed Frequency Channel Index -->
+			<ChannelIndex>0</ChannelIndex> <!-- Only valid for AntennaID = 0  -->
+			<!-- Power index from 0 to 220.   Real power = (power index + 100) / 10 dBm-->
+			<TransmitPower>200</TransmitPower>
+		</RFTransmitter>
+		<AntennaID>1</AntennaID>
+		<RFTransmitter>
+			<HopTableID>0</HopTableID>
+			<ChannelIndex>0</ChannelIndex>
+			<!-- Power index from 0 to 220.   Real power = (power index + 100) / 10 dBm-->
+			<TransmitPower>200</TransmitPower>
+		</RFTransmitter>
+		<C1G2InventoryCommand>
+			<TagInventoryStateAware>false</TagInventoryStateAware>
+			<C1G2RFControl>
+				<ModeIndex>1</ModeIndex>
+				<!-- Unused -->
+				<Tari>0</Tari>
+			</C1G2RFControl>
+			<C1G2SingulationControl>
+				<!-- Session must be the same for all ports-->
+				<Session>0</Session>
+				<TagPopulation>600</TagPopulation>
+				<!-- Unused -->
+				<TagTransitTime>0</TagTransitTime>
+			</C1G2SingulationControl>
+		</C1G2InventoryCommand>
+	</AntennaConfiguration>
+	<AntennaConfiguration>
+		<AntennaID>2</AntennaID>
+		<RFTransmitter>
+			<HopTableID>0</HopTableID>
+			<ChannelIndex>0</ChannelIndex>
+			<!-- Power index from 0 to 220.   Real power = (power index + 100) / 10 dBm-->
+			<TransmitPower>200</TransmitPower>
+		</RFTransmitter>
+		<C1G2InventoryCommand>
+			<TagInventoryStateAware>false</TagInventoryStateAware>
+			<C1G2RFControl>
+				<ModeIndex>1</ModeIndex>
+				<Tari>0</Tari>
+			</C1G2RFControl>
+			<C1G2SingulationControl>
+				<Session>0</Session>
+				<TagPopulation>600</TagPopulation>
+				<TagTransitTime>0</TagTransitTime>
+			</C1G2SingulationControl>
+		</C1G2InventoryCommand>
+	</AntennaConfiguration>
+	<AntennaConfiguration>
+		<AntennaID>3</AntennaID>
+		<RFTransmitter>
+			<HopTableID>0</HopTableID>
+			<ChannelIndex>0</ChannelIndex>
+			<!-- Power index from 0 to 220.   Real power = (power index + 100) / 10 dBm-->
+			<TransmitPower>200</TransmitPower>
+		</RFTransmitter>
+		<C1G2InventoryCommand>
+			<TagInventoryStateAware>false</TagInventoryStateAware>
+			<C1G2RFControl>
+				<ModeIndex>1</ModeIndex>
+				<Tari>0</Tari>
+			</C1G2RFControl>
+			<C1G2SingulationControl>
+				<Session>0</Session>
+				<TagPopulation>600</TagPopulation>
+				<TagTransitTime>0</TagTransitTime>
+			</C1G2SingulationControl>
+		</C1G2InventoryCommand>
+	</AntennaConfiguration>
+	<AntennaConfiguration>
+		<AntennaID>4</AntennaID>
+		<RFTransmitter>
+			<HopTableID>0</HopTableID>
+			<ChannelIndex>0</ChannelIndex>
+			<!-- Power index from 0 to 220.   Real power = (power index + 100) / 10 dBm-->
+			<TransmitPower>200</TransmitPower>
+		</RFTransmitter>
+		<C1G2InventoryCommand>
+			<TagInventoryStateAware>false</TagInventoryStateAware>
+			<C1G2RFControl>
+				<ModeIndex>1</ModeIndex>
+				<Tari>0</Tari>
+			</C1G2RFControl>
+			<C1G2SingulationControl>
+				<Session>0</Session>
+				<TagPopulation>600</TagPopulation>
+				<TagTransitTime>0</TagTransitTime>
+			</C1G2SingulationControl>
+		</C1G2InventoryCommand>
+	</AntennaConfiguration>
+    <ROReportSpec>
+        <ROReportTrigger>Upon_N_Tags_Or_End_Of_ROSpec</ROReportTrigger>
+        <N>1</N>
+        <TagReportContentSelector>
+            <EnableROSpecID>false</EnableROSpecID>
+            <EnableSpecIndex>false</EnableSpecIndex>
+            <EnableInventoryParameterSpecID>false</EnableInventoryParameterSpecID>
+            <EnableAntennaID>false</EnableAntennaID>
+            <EnableChannelIndex>false</EnableChannelIndex>
+            <EnablePeakRSSI>false</EnablePeakRSSI>
+            <EnableFirstSeenTimestamp>false</EnableFirstSeenTimestamp>
+            <EnableLastSeenTimestamp>false</EnableLastSeenTimestamp>
+            <EnableTagSeenCount>false</EnableTagSeenCount>
+            <EnableAccessSpecID>false</EnableAccessSpecID>
+            <C1G2EPCMemorySelector>
+                <EnableCRC>false</EnableCRC>
+                <EnablePCBits>false</EnablePCBits>
+            </C1G2EPCMemorySelector>
+        </TagReportContentSelector>
+    </ROReportSpec>
+</SET_READER_CONFIG>

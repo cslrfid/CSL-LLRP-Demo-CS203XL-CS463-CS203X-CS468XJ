@@ -9,7 +9,7 @@
 	<VendorIdentifier>51654</VendorIdentifier>
 	<!-- Message type 100 is to set antenna dwell time-->
 	<MessageSubtype>100</MessageSubtype>
-	<!-- Format: dwell time for port 1 (Hex #, 2 bytes)|dwell time for port 2 (Hex #, 2 bytes)|dwell time for port 3 (Hex #, 2 bytes)|dwell time for port 4 (Hex #, 2 bytes)  -->
-	<!-- Example to apply to individual port. Port 1 = 1000ms (Hex # is 03E8); Port 2 = 1000ms(Hex # is 03E8); Port 3 = 1000ms(Hex # is 03E8); Port 4 = 1000ms(Hex # is 03E8);-->
-	<Data>03E803E803E803E8</Data>
+	<!-- Format: dwell time for port 1 (Hex #, 2 bytes)|dwell time for port 2 (Hex #, 2 bytes)|dwell time for port 3 (Hex #, 2 bytes)|dwell time for port 4 (Hex #, 2 bytes)...to port 16  -->
+	<!-- Example to apply to individual port. Port 1 = 1000ms (Hex # is 03E8); Port 2 = 1000ms(Hex # is 03E8); Port 3 = 1000ms(Hex # is 03E8); Port 4 = 1000ms(Hex # is 03E8)...to port 16;-->
+	<Data>03E803E803E803E803E803E803E803E803E803E803E803E803E803E803E803E8</Data>
 </CUSTOM_MESSAGE>
